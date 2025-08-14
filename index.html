@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carole Estrellia | Développeuse Fullstack</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Navigation droite -->
+    <div class="nav-right">
+        <a href="#a-propos" class="nav-icon" data-tooltip="À propos">
+            <i class="fas fa-user"></i>
+        </a>
+        <a href="#competences" class="nav-icon" data-tooltip="Compétences">
+            <i class="fas fa-laptop-code"></i>
+        </a>
+        <a href="#outils" class="nav-icon" data-tooltip="Outils">
+            <i class="fas fa-tools"></i>
+        </a>
+        <a href="#projets" class="nav-icon" data-tooltip="Projets">
+            <i class="fas fa-briefcase"></i>
+        </a>
+        <a href="#contact" class="nav-icon" data-tooltip="Contacts">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- Hero Section avec photo -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-rocket"></i> Développeuse Backend JavaScript
+                    </div>
+                    <div class="hero-names">
+                        <h2 class="hero-title" style="font-size:2.1rem;line-height:1.1;margin-bottom:2px;">Carole Estrellia</h2>
+                        <h4 class="hero-title" style="font-size:1.1rem;font-weight:600;line-height:1.1;margin-bottom:18px;letter-spacing:2px;">MARIYA-ONDZAGHE</h4>
+                    </div>
+                    <p class="hero-text">
+                        Je transforme des idées complexes en solutions techniques élégantes. 
+                        Spécialisée en développement backend avec Node.js, en transition vers 
+                        le fullstack pour maîtriser l'ensemble du cycle de vie des applications.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">
+                            <i class="fas fa-code"></i> Voir mes projets
+                        </a>
+                        <button id="cvBtn" class="btn btn-cv">
+                            <i class="fas fa-file-alt"></i> Curriculum Vitae
+                        </button>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i> Me contacter
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-content">
+                    <div class="profile-image-placeholder">
+                        <img src="images/sans_fond.png" class="profile-image" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section id="a-propos">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Mon parcours</div>
+                <h2 class="section-title">À propos de moi</h2>
+                <p class="section-text">Une développeuse passionnée avec une solide expérience backend et une soif d'apprendre</p>
+            </div>
+
+            <div class="about-container">
+                <!-- Expérience professionnelle -->
+                <div class="about-column">
+                    <h3><i class="fas fa-briefcase"></i> Formations Professionnelles</h3>
+                    
+                    <div class="timeline">
+                        <!-- Expérience 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2025 - Présent</div>
+                            <h4 class="timeline-title">Développeuse Backend Junior</h4>
+                            <div class="timeline-company">Ecole 241, Libreville</div>
+                            <p class="timeline-description">
+                                <br>Conception et développement d'APIs évolutives.<br> 
+                                Mise en place de solutions numériques et gestion de bases de données.<br> 
+                                Développement Web et Web Mobile.
+                            </p>
+                        </div>
+                        
+                        <!-- Expérience 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2025</div>
+                            <h4 class="timeline-title">Développement Web</h4>
+                            <div class="timeline-company">Ecole 241, Libreville</div>
+                            <p class="timeline-description">
+                                <br>Développement d'applications web complètes. <br>
+                                Gestion et suivi de projets.<br>
+                                Gestion de bases de données.<br>
+                                Conception d'APIs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formation -->
+                <div class="about-column">
+                    <h3><i class="fas fa-graduation-cap"></i> Diplômes</h3>
+                    
+                    <div class="timeline">
+                        <!-- Formation 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023 - 2024</div>
+                            <h4 class="timeline-title">Diplôme de Technicien Supérieur en Génie Informatique</h4>
+                            <div class="timeline-company">Institut National de la Poste, des Technologies de l'Information et de la Communication (INPTIC)</div>
+                            <p class="timeline-description">
+                                <br>Fondements de l'informatique, algorithmique et programmation.<br> 
+                                Projets pratiques en développement web et bases de données.<br>
+                                Maintenance informatique et réseaux. 
+                            </p>
+                        </div>
+                        
+                        <!-- Formation 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2018 - 2019</div>
+                            <h4 class="timeline-title">Baccalauréat série D</h4>
+                            <div class="timeline-company">Lycée National Léon MBA</div>
+                            <p class="timeline-description">
+                                <br>Obtention d'un baccalauréat scientifique.
+                                
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="competences">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Mes domaines d'expertise</div>
+                <h2 class="section-title">Compétences Techniques</h2>
+                <p class="section-text">Un équilibre entre expertise backend solide et progression frontend continue</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="skill-title">Backend</h3>
+                    <ul class="skill-list">
+                        <li>Node.js & Express.js</li>
+                        <li>API  & API REST</li>
+                        <li>MongoDB, PostgreSQL, Supabase</li>
+                        <li>Authentification (JWT, OAuth)</li>
+                        <li>Tests unitaires </li>
+                        <li>Déploiement et documentation d'APIs</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="skill-title">Frontend</h3>
+                    <ul class="skill-list">
+                        <li>JavaScript ES6+</li>
+                        <li>HTML5, CSS3, Tailwind CSS</li>
+                        <li>Responsive Design</li>
+                        <li>React & Next.js</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="skill-title">DevOps & Outils</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Docker </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projets">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Mon travail récent</div>
+                <h2 class="section-title">Projets</h2>
+                <p class="section-text">Des solutions backend robustes avec une intégration frontend progressive</p>
+            </div>
+            
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-shopping-cart project-icon"></i>
+                        <span class="project-badge">Fullstack</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Plateforme de Tutorat</h3>
+                        <p class="project-description">
+                            Solution en ligne pour trouver et proposer des cours particuliers, avec API Node.js et interface HTML/CSS/JS. 
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">Express</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-lock project-icon"></i>
+                        <span class="project-badge">Backend</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Système d'Authentification</h3>
+                        <p class="project-description">
+                            Module d'authentification sécurisé avec JWT, OAuth 2.0, (gestion des rôles, sessions et protection CSRF).
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">JWT</span>
+                            <span class="project-tag">OAuth</span>
+                            <span class="project-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fas fa-tasks project-icon"></i>
+                        <span class="project-badge">Fullstack</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Application de Gestion de Tâches</h3>
+                        <p class="project-description">
+                            Application de productivité avec API GraphQL et interface React. 
+                            Fonctionnalités temps réel, notifications et analyses de performance.
+                        </p>
+                        <div class="project-tags">
+                            <span class="project-tag">GraphQL</span>
+                            <span class="project-tag">Apollo</span>
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">MongoDB</span>
+                            <span class="project-tag">WebSockets</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Restons en contact</div>
+                <h2 class="section-title">Contactez-moi</h2>
+                <p class="section-text">Disponible pour des opportunités freelance et full-time</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:mariyaoce@gmail.com">mariyaoce@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Localisation</h3>
+                            <p>Libreville, Gabon</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="www.linkedin.com/in/iam-cemo">www.linkedin.com/in/iam-cemo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/iam-cemo">github.com/iam-cemo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" class="form-control" placeholder="Votre nom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" class="form-control" placeholder="votre@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Quel est le sujet de votre message ?">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Décrivez votre projet ou demande..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">Carole Estrellia</div>
+            <p class="footer-text">
+                Développeuse backend JavaScript spécialisée dans la création d'API performantes et de systèmes évolutifs. 
+                En transition vers le développement fullstack pour maîtriser l'ensemble du cycle de vie des applications.
+            </p>
+            
+            <div class="social-links">
+                <a href="www.linkedin.com/in/iam-cemo" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/iam-cemo" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2025 Carole Estrellia. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal CV -->
+    <div id="cvModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="modal-header">
+          <h2>Curriculum Vitae</h2>
+          <p>Carole Estrellia MARIYA-ONDZAGHE</p>
+        </div>
+        <div class="cv-container">
+          <img src="images/cv.jpg" alt="CV Carole Estrellia" class="cv-image">
+        </div>
+        <a id="downloadCvBtn" class="download-btn" href="images/cv.jpg" download="CV_Carole_Estrellia.jpg">
+          <i class="fas fa-download"></i> Télécharger le CV (JPG)
+        </a>
+      </div>
+    </div>
+
+<script src="main.js"></script>
+</body>
+</html>
