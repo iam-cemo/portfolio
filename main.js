@@ -2,22 +2,27 @@
         document.querySelectorAll('.nav-icon').forEach(icon => {
             icon.addEventListener('click', function(e) {
                 e.preventDefault();
-                
                 const targetId = this.getAttribute('href');
                 const targetElement = document.querySelector(targetId);
-                
                 if (targetElement) {
                     // Mettre à jour l'icône active
                     document.querySelectorAll('.nav-icon').forEach(i => {
                         i.classList.remove('active');
                     });
                     this.classList.add('active');
-                    
-                    // Défilement fluide
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
+                    // Si c'est le carousel outils, scroll dessus (offset ajusté)
+                    if (targetId === '#carousel-outils') {
+                        const offset = window.innerWidth < 600 ? 10 : 120;
+                        window.scrollTo({
+                            top: targetElement.offsetTop - offset,
+                            behavior: 'smooth'
+                        });
+                    } else {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
                 }
             });
         });
@@ -125,52 +130,49 @@
             }, 1500);
         }
 
-        if (cvBtn && modal && closeBtn && downloadBtn) {
-            // Ouvrir le modal CV
-            cvBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                modal.style.display = 'block';
-                document.body.style.overflow = 'hidden';
-            });
+                if (cvBtn && modal && closeBtn && downloadBtn) {
+                        // Ouvrir le modal CV
+                        cvBtn.addEventListener('click', function(e) {
+                                e.preventDefault();
+                                modal.style.display = 'block';
+                                document.body.style.overflow = 'hidden';
+                        });
 
-            // Fermer le modal
-            closeBtn.addEventListener('click', function() {
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            });
+                        // Fermer le modal
+                        closeBtn.addEventListener('click', function() {
+                                modal.style.display = 'none';
+                                document.body.style.overflow = 'auto';
+                        });
 
-            // Fermer le modal en cliquant en dehors
-            window.addEventListener('click', function(e) {
-                if (e.target === modal) {
-                    modal.style.display = 'none';
-                    document.body.style.overflow = 'auto';
+                        // Fermer le modal en cliquant en dehors
+                        window.addEventListener('click', function(e) {
+                                if (e.target === modal) {
+                                        modal.style.display = 'none';
+                                        document.body.style.overflow = 'auto';
+                                }
+                        });
+
+                        // Fermer le modal CV après le clic sur le lien de téléchargement
+                        downloadBtn.addEventListener('click', function() {
+                            setTimeout(() => {
+                                modal.style.display = 'none';
+                                document.body.style.overflow = 'auto';
+                            }, 200);
+                        });
                 }
-            });
 
-            // Télécharger le CV
-            downloadBtn.addEventListener('click', function(e) {
-                // Téléchargement direct et retour à la section À propos
-                e.preventDefault();
-                // Déclencher le téléchargement natif
-                const link = document.createElement('a');
-                link.href = 'images/cv.jpg';
-                link.download = 'CV_Carole_Estrellia.jpg';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-                // Fermer le modal CV
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-                // Scroller vers la section À propos
-                const aproposSection = document.getElementById('a-propos');
-                if (aproposSection) {
-                    window.scrollTo({
-                        top: aproposSection.offsetTop,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        }
+                // Formulaire de contact : toast après envoi
+                document.addEventListener('DOMContentLoaded', function() {
+                    const contactForm = document.getElementById('contactForm');
+                    if (contactForm) {
+                        contactForm.addEventListener('submit', function(e) {
+                            // Pour mailto, laisser le comportement par défaut, mais afficher un toast
+                            setTimeout(() => {
+                                showSuccessToast('Merci pour votre message !');
+                            }, 500);
+                        });
+                    }
+                });
         
         // Correction du lien À propos
         const navApropos = document.querySelector('.nav-right a[href="#a-propos"]');
